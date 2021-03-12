@@ -1,0 +1,1 @@
+This wiki will be mainly for explaining data formats used in the game.
