@@ -45,4 +45,4 @@ RSZ (**R**E **S**eriali**z**ation?) is a common blob seen in various file format
     }
     ```
 1. near the bottom of `rsz/mod.rs`, register the types you just defined by `r!(StockData, OtherKindsOfData,...);`
-1. If everything goes fine, the `Rsz` parser should be able to handle the new type. If the parent file is a `.user` file, you can now code a new command in the main to open the file with `User` struct and do `serde_json::to_string_pretty(&user.rsz.deserialize_single::<T>())` to get a JSON dump. Here `T` is the "root" object type, and should be the type corresponding to the last hash you recorded before. If the parent file is in other format, please refer to the corresponding file format wiki.
+1. If everything goes fine, the `Rsz` parser should be able to handle the new type. If the parent file is a `.user` file, you can read the file using `mhrice read-user -u TheFile.user`. If the parent file is in other format, please refer to the corresponding file format wiki.
